@@ -1,0 +1,52 @@
+@baseUrl = http://localhost:8080
+@contentType = application/json
+
+### GET все вакансии
+GET {{baseUrl}}/api/vacancies
+Content-Type: {{contentType}}
+
+### POST создать первую вакансию
+POST {{baseUrl}}/api/vacancies
+Content-Type: {{contentType}}
+
+{
+  "title": "Курьер",
+  "description": "Доставляем пельмени",
+  "salary": 350000,
+  "isActive": true
+}
+
+
+### POST создать вторую вакансию
+POST {{baseUrl}}/api/vacancies
+Content-Type: {{contentType}}
+
+{
+  "title": "Разработчки",
+  "description": "nda",
+  "salary": 2800,
+  "isActive": true
+}
+
+
+### POST создать третью вакансию
+POST {{baseUrl}}/api/vacancies
+Content-Type: {{contentType}}
+
+{
+  "title": "Фанатазия кончилась",
+  "description": "А билеты на авиаселйс нет. Ищем SMM спецмалиста",
+  "salary": 150000,
+  "isActive": false
+}
+
+
+### GET все вакансии
+GET {{baseUrl}}/api/vacancies
+Content-Type: {{contentType}}
+
+
+### GET вакансию по ID = 1
+GET {{baseUrl}}/api/vacancies/1
+Content-Type: {{contentType}}
+
